@@ -1,6 +1,7 @@
-flask==3.*
-flask-cors==5.*
+flask==3.1.3
+flask-cors==5.0.1
 ifcopenshell==0.9.0.post1
-trimesh==4.*
-numpy
-gunicorn
+trimesh==5.2.4
+scipy==1.18.1
+numpy==2.5.5
+gunicorn==27.0.1
